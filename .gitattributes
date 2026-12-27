@@ -1,0 +1,2 @@
+# Serve every file byte-for-byte; the suitcase checks each one by its SHA-256
+* -text
