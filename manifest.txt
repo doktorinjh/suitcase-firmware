@@ -1,5 +1,5 @@
 esp_version=2026.12.27-1531
 esp_url=https://raw.githubusercontent.com/doktorinjh/suitcase-firmware/main/esp-2026.12.27-1531.bin
 esp_sha256=4fd32f4c65638a3113ee72fa3e33c3a50332e1f472d64b4e2d4e30c3b475c3da
-mega_url=https://raw.githubusercontent.com/doktorinjh/suitcase-firmware/main/mega-614c6c63.hex
-mega_sha256=614c6c63a7aeadacc4e5eb18fbadf20fd3a4a6cd297ce6e6803e0523653909c5
+mega_url=https://raw.githubusercontent.com/doktorinjh/suitcase-firmware/main/mega-7f6d4326.hex
+mega_sha256=7f6d4326b0c2fb25ebbc32e77ac2052087fe5b8881adcdff4bf9b32ae79dd286
